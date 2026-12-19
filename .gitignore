@@ -1,0 +1,27 @@
+# Local configuration, credentials and raw captures
+.env*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.log
+private/
+raw/
+backups/
+models/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.onnx
+*.iso
+*.img
+*.vhd*
+*.vmdk
+*.qcow2
+*.zip
+*.tar*
+*.7z
+__pycache__/
+.venv/
+.DS_Store
