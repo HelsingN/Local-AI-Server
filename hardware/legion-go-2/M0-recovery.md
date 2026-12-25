@@ -13,9 +13,9 @@
 
 Clonezilla reported all four partition images as restorable. The reserved partition was saved as raw blocks and has no filesystem to check. A restore rehearsal would require a separate expendable disk. Keep the original recovery copy offline.
 
-## Remaining storage prerequisite
+## Samsung T9 migration
 
-[Issue #1](https://github.com/HelsingN/Local-AI-Server/issues/1) also tracks migration of existing files from the Samsung T9. This remains unconfirmed. Keep the T9 disconnected for the first live boot. Before repurposing it, compare the files with an independent copy and confirm that the copy is readable.
+[Issue #1](https://github.com/HelsingN/Local-AI-Server/issues/1) records the confirmed transfer of existing files off the Samsung T9. Keep both external SSDs disconnected for the first live boot. Verification of the transferred files is a separate [M2 pre-write check](https://github.com/HelsingN/Local-AI-Server/issues/3).
 
 ## Next session
 
