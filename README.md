@@ -2,7 +2,7 @@
 
 Can a 32 GB handheld run a useful local coding assistant when model weights exceed available memory? The first experiment compares the same GGUF on internal NVMe and a Samsung T9. It measures startup and sustained generation separately.
 
-**Status** — planning and recovery preparation. No hardware measurements have been published.
+**Status** — [Factory OOBE recovery checks passed](hardware/legion-go-2/M0-recovery.md). Next up is Ubuntu Live. No inference benchmarks have been published.
 
 | Start here | What you will find |
 | --- | --- |
