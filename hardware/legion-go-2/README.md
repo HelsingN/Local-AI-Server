@@ -32,8 +32,6 @@ Use [Try Ubuntu](https://ubuntu.com/desktop/docs/en/26.04/tutorial/try-ubuntu-de
 
 ### M2 layout decision
 
-Before writing to the T9, verify the independent copy of its existing files. Keep the B0 recovery disk disconnected during installation. Prefer a separate test target for Windows if virtual disk isolation cannot be verified.
-
-Decide whether to test Windows To Go on a dedicated fixed VHD on the [ST300](https://help.iodd.kr/product-reference-wiki/iodd-st300) or the T9 before partitioning. Rufus may erase the selected target. For VHD deployment expose only the new virtual disk and verify its capacity. Keep VHDX for archival use.
+Before writing to the T9, verify the independent copy of its existing files. Choose the Linux and Windows test targets before partitioning. Keep the B0 recovery disk disconnected during installation. If considering a fixed VHD on the [ST300](https://help.iodd.kr/product-reference-wiki/iodd-st300), first secure an independent verified B0 copy on disconnected media. Expose only the new virtual disk and verify its capacity. Rufus may erase the selected target. Keep VHDX for archival use.
 
 For persistent Linux place EFI and root on the external drive. Check the installer write summary before proceeding. Test external boot and normal startup with USB disconnected. Keep encryption and TPM settings intact. If internal storage is inaccessible, defer the comparison.
