@@ -2,7 +2,7 @@
 
 Open the linked issue for the current state. Complete each stage only after verifying its exit criteria.
 
-[B0 recovery report](hardware/legion-go-2/M0-recovery.md) · Image verification and rediscovery passed. The T9 file migration check remains open before any writes to that drive. M1 can proceed with both external SSDs disconnected.
+[B0 recovery report](hardware/legion-go-2/M0-recovery.md) · Image verification and rediscovery passed. The T9 files have been moved. Check the transferred files before writing to the T9 in M2. M1 can proceed with both external SSDs disconnected.
 
 | Stage | Evidence required to proceed |
 | --- | --- |
