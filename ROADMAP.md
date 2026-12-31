@@ -8,7 +8,7 @@ Open the linked issue for the current state. Complete each stage only after veri
 | --- | --- |
 | [M0 · Recovery](https://github.com/HelsingN/Local-AI-Server/issues/1) | Verified whole-disk image visible from freshly booted recovery media |
 | [M1 · Live Linux](https://github.com/HelsingN/Local-AI-Server/issues/2) | Hardware checklist and idle memory baseline |
-| [M2 · External OS](https://github.com/HelsingN/Local-AI-Server/issues/3) | Independent boot and accessible model library |
+| [M2 · External OS](https://github.com/HelsingN/Local-AI-Server/issues/3) | Independent boot and accessible model library · [Windows To Go plan](hardware/legion-go-2/M2-windows-to-go.md) |
 | [M3 · Storage](https://github.com/HelsingN/Local-AI-Server/issues/4) | Three cold/warm pairs per drive for each viable configuration |
 | [M4 · Decision](https://github.com/HelsingN/Local-AI-Server/issues/5) | Reproducible settings and evaluated coding and log-analysis tasks |
 
