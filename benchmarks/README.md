@@ -13,3 +13,9 @@
 Use [template.csv](template.csv) for successful runs. Use a short non-identifying config name. Drive is **nvme** or **t9** and phase is **cold** or **warm**. Measure load_s from process launch to model readiness and ttft_s from request submission to first token on the ready server. Report prompt and generation tokens per second separately. Use peak process RSS in GiB and mean physical reads from the model drive in decimal MB/s during generation.
 
 [The summary script](summarize.py) groups by configuration, drive and phase. It outputs sample count, medians and the observed generation range. Check that both drives are present before interpreting a comparison. Never combine measurements from different configs. No device results are available yet.
+
+## Planned external OS comparison
+
+Compare [external Windows](../hardware/legion-go-2/M2-windows-to-go.md) with persistent Linux. Leave factory OOBE untouched. Hold model hash, runtime revision, Vulkan offload, context, prompts, storage path characteristics, power limit and cooling constant. Report unavoidable differences. Assign separate configuration IDs to OS, driver, Quality of Life and Legion Space variants. Change one factor per comparison.
+
+After five minutes idle, sample once per second for 60 seconds. Report median system RAM in use (total minus available, GiB) and CPU utilization (%), with OS counter names. Record mean input power (W) and peak APU temperature (°C) over each measured interval when comparable sensors are available. Record charging state, sustained run duration and failures. Keep these observations separate from the storage CSV. Report unavailable readings explicitly.
